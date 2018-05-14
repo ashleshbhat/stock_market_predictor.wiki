@@ -6,3 +6,4 @@ This repo is the final project for BIGDATA subject in MASTEAM. Basically the pro
 
 > Quote
 
+* [Alphavantage API](https://github.com/ashleshbhat/stock_market_predictor/wiki/Alphavantage-API)
