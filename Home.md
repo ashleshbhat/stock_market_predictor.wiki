@@ -2,8 +2,14 @@ Welcome to the stock_market_predictor wiki about our project called `Profit Make
 
 # Introduction
 
-This repo is the final project for our BIGDATA subject in the MASTEAM degree at UPC-Castelldefels. Basically the project is to predict stock exchange price for some comapnies listed in NASDAQ.
+This repo is the final project for our BIGDATA subject in the MASTEAM degree at UPC-Castelldefels. Basically the project is to predict stock price for listed in the NASDAQ.
 
-> Quote
+For the beginning we focused only on the stock Apple but the same procedure should be reproducible for other stocks in the same way. 
 
-* [Alphavantage API](https://github.com/ashleshbhat/stock_market_predictor/wiki/Alphavantage-API)
+We structured our into the following parts:
+* [Utilization of the Alphavantage API for stock data collection](https://github.com/ashleshbhat/stock_market_predictor/wiki/Alphavantage-API)
+* Gathering news information through the NYT data feed
+* Processing the stock data utilizing parameters from technical stock analysis
+* Processing the news information with sentiment analysis
+* Running classification and regression algorithms on the collected data
+* Conclusions 
