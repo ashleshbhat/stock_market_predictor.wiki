@@ -6,7 +6,7 @@ With the Article Search API, you can search New York Times articles from Sept. 1
 [Access NTY Developer ](https://developer.nytimes.com)
 
 
-##Function used to get New York Times news data 
+## Function used to get New York Times news data 
 
 This function Makes the API call with the keywords with **keywords**,**begin date** and **end date** passed to it. 
 Note that the querry is made only under the Technology section.
