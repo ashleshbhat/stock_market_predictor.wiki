@@ -6,9 +6,14 @@ With the Article Search API, you can search New York Times articles from Sept. 1
 [Access NTY Developer ](https://developer.nytimes.com)
 
 
-Function used to get New York Times news data 
+##Function used to get New York Times news data 
+
+This function Makes the API call with the keywords with **keywords**,**begin date** and **end date** passed to it. 
+Note that the querry is made only under the Technology section.
+It extracts only 3 data feilds from the json which are **snippet** , **abstract** and **lead_paragraph**
 
 ```
+
 def get_NYT_data(querry,begin_date,end_date):
     url = ('https://api.nytimes.com/svc/search/v2/articlesearch.json?'
     '&api-key=3db8810edc4847fb895660fffe514214'
