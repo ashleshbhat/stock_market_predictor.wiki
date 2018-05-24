@@ -49,7 +49,7 @@ def get_NYT_data(querry,begin_date,end_date):
         news_count = news_count + 1
             
     return output,news_count
-```
+```python
 ## get_NYT_multiple_weeks function
 This function makes the function call to get news data for each week and cleans it and saves a text file for each week.
 Note that keywords are **"apple iphone,apple ipad,apple,apple ipod,macbook,macintosh" **
