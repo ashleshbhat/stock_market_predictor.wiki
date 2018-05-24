@@ -8,7 +8,7 @@ With the Article Search API, you can search New York Times articles from Sept. 1
 
 Function used to get New York Times new## s data 
 
-`
+```
 def get_NYT_data(querry,begin_date,end_date):
     url = ('https://api.nytimes.com/svc/search/v2/articlesearch.json?'
     '&api-key=3db8810edc4847fb895660fffe514214'
@@ -43,4 +43,5 @@ def get_NYT_data(querry,begin_date,end_date):
         
         news_count = news_count + 1
             
-    return output,news_count`
+    return output,news_count
+```
