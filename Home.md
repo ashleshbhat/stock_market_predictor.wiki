@@ -12,4 +12,5 @@ We structured our into the following parts:
 * Processing the stock data utilizing parameters from technical stock analysis
 * Processing the news information with sentiment analysis
 * Running classification and regression algorithms on the collected data
+* Some results and comments
 * Conclusions 
