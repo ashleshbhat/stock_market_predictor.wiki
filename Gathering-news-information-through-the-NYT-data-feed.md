@@ -12,7 +12,7 @@ This function Makes the API call with the keywords with **keywords**,**begin dat
 Note that the querry is made only under the Technology section.
 It extracts only 3 data feilds from the json which are **snippet** , **abstract** and **lead_paragraph**
 
-```
+```python
 
 def get_NYT_data(querry,begin_date,end_date):
     url = ('https://api.nytimes.com/svc/search/v2/articlesearch.json?'
