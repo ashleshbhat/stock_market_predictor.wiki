@@ -6,7 +6,7 @@ With the Article Search API, you can search New York Times articles from Sept. 1
 [Access NTY Developer ](https://developer.nytimes.com)
 
 
-## Function used to get New York Times news data 
+## get_NYT_data function
 
 This function Makes the API call with the keywords with **keywords**,**begin date** and **end date** passed to it. 
 Note that the querry is made only under the Technology section.
@@ -50,7 +50,24 @@ def get_NYT_data(querry,begin_date,end_date):
             
     return output,news_count
 ```
-
-This function Makes the API call with the keywords with **keywords**,**begin date** and **end date** passed to it. 
-Note that the querry is made only under the Technology section.
-It extracts only 3 data feilds from the json which are **snippet** , **abstract** and **lead_paragraph**
+## get_NYT_multiple_weeks function
+This function makes the function call to get news data for each week and cleans it and saves a text file for each week.
+Note that keywords are **"apple iphone,apple ipad,apple,apple ipod,macbook,macintosh" **
+```
+def get_NYT_multiple_weeks(number_of_weeks):
+    date_end = datetime.datetime(2018,5,20)
+    for loop in range (0, number_of_weeks):
+        date_begin = date_end - datetime.timedelta(days = 6)
+        date_end_parsed = str(date_end).replace("-","")[0:8]
+        date_begin_parsed = str(date_begin).replace("-","")[0:8]
+        print("working on the week "+str(date_begin)+" to "+str(date_end))
+        out,count = get_NYT_data("apple iphone,apple ipad,apple,apple ipod,macbook,macintosh",date_begin_parsed,date_end_parsed)
+        filename = "AAPL/NYT/"+date_begin_parsed+"_"+date_end_parsed+".txt"
+        os.makedirs(os.path.dirname(filename), exist_ok=True)
+        out_file = open(filename,"w")
+        out_file.write(str(out.encode("utf-8")))
+        out_file.close()
+        
+        date_end = date_end - datetime.timedelta(days = 7)
+        time.sleep(0.5)
+```
