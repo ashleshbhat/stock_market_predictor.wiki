@@ -1,8 +1,8 @@
-Welcome to the stock_market_predictor wiki!
+Welcome to the stock_market_predictor wiki about our project called `Profit Maker`!
 
 # Introduction
 
-This repo is the final project for BIGDATA subject in MASTEAM. Basically the project is to predict stock exchange price for some comapnies listed in NASDAQ.
+This repo is the final project for our BIGDATA subject in the MASTEAM degree at UPC-Castelldefels. Basically the project is to predict stock exchange price for some comapnies listed in NASDAQ.
 
 > Quote
 
