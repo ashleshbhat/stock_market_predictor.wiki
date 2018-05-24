@@ -52,9 +52,11 @@ def get_NYT_data(querry,begin_date,end_date):
 ```
 ## get_NYT_multiple_weeks function
 This function makes the function call to get news data for each week and cleans it and saves a text file for each week.
+---
 Note that keywords are **"apple iphone,apple ipad,apple,apple ipod,macbook,macintosh" **
-> Note that sleep(0.5) is used because the API have a limit per second
-
+---
+Note that sleep(0.5) is used because the API have a limit per second
+---
 
 
 ```python
