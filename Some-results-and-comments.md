@@ -11,9 +11,10 @@
 We tried regression with two different input parameters the first one being a basic and second one with more
 ### Input parameters 1
 Some of the Basic Parameters used
+
 |parameter name |detail|
 |--- | --- |
-|`n-1`|      Last week price|
+|`n-1`|      price 1 week ago|
 |`m_avg_5`  |average price of last 5 weeks|
 |`max_10`   |maximum price of last 10 weeks|
 |`min_10`   |minimum price of last 10 weeks|
@@ -21,15 +22,17 @@ Some of the Basic Parameters used
 |`pos_simple`  |basic sentiment analysis positive score |
 |`neg_simple`  |basic sentiment analysis negative score|
 
+
 ### Input parameters 2
 Extra parameters used over the previous
+
 |parameter name |detail|
 |--- | --- |
 |`n-2`|price of 2 weeks ago|
 |`n-3`|price of 3 weeks ago|
 |`n-4`|price of 4 weeks ago|
 |`n-5`|price of 5 weeks ago|
-|`diff%-1| percentage difference btween 
+|`diff%-1| percentage difference of price between 1 week and 2 weeks ago| 
 
 
 
