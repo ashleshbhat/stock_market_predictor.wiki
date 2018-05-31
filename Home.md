@@ -10,5 +10,5 @@ We structured our wiki into the following parts:
 * [Utilization of the Alphavantage API for stock data collection](https://github.com/ashleshbhat/stock_market_predictor/wiki/Utilization-of-the-Alphavantage-API-for-stock-data-collection)
 * [Gathering news information through the NYT data feed](https://github.com/ashleshbhat/stock_market_predictor/wiki/Gathering-news-information-through-the-NYT-data-feed)
 * [Processing the news information with sentiment analysis](https://github.com/ashleshbhat/stock_market_predictor/wiki/Processing-the-news-information-with-sentiment-analysis)
-* [Algorithms and Results](https://github.com/ashleshbhat/stock_market_predictor/wiki/Some-results-and-comments)
+* [Algorithms and Results](https://github.com/ashleshbhat/stock_market_predictor/wiki/Algorithms-and-results)
 * [Conclusions](https://github.com/ashleshbhat/stock_market_predictor/wiki/Conclusions) 
