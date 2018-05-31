@@ -6,7 +6,7 @@ This repo is the final project for our BIGDATA subject in the MASTEAM degree at 
 
 For the beginning we focused only on the stock Apple but the same procedure should be reproducible for other stocks in the same way. 
 
-We structured our into the following parts:
+We structured our wiki into the following parts:
 * [Utilization of the Alphavantage API for stock data collection](https://github.com/ashleshbhat/stock_market_predictor/wiki/Utilization-of-the-Alphavantage-API-for-stock-data-collection)
 * [Gathering news information through the NYT data feed](https://github.com/ashleshbhat/stock_market_predictor/wiki/Gathering-news-information-through-the-NYT-data-feed)
 * [Processing the stock data utilizing parameters from the technical stock analysis](https://github.com/ashleshbhat/stock_market_predictor/wiki/Processing-the-stock-data-utilizing-parameters-from-technical-stock-analysis)
